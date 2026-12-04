@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Baloo 2', sans-serif;
+    
+}
+
+body {
+    min-height: 100vh;
+    background-image: url('../img/Background.gif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.navbar {
+    width: 100%;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 4px 25px rgba(120, 150, 255, 0.15);
+}
+
+.logo {
+    position: absolute;
+    left: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 150px;
+    width: auto;
+}
+
+.nav-buttons {
+    margin-left: auto;
+}
+
+.nav-buttons button {
+    font-size: 20px;
+    font-family: 'Saira', sans-serif;
+    padding: 14px 26px;
+    border-radius: 20px;
+    border: 3px solid #b9c6ff;
+    background: rgba(255, 255, 255, 0.4);
+    color: #6a7cff;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.nav-buttons button:hover {
+    background: rgba(200, 210, 255, 0.6);
+    box-shadow: 0 0 10px rgba(140, 160, 255, 0.5);
+}
+
+
+.login-container {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+
+.login-box {
+    width: 500px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(120, 150, 255, 0.15);
+    text-align: center;
+}
+
+
+.login-box h1 {
+    font-family: 'Quicksand', sans-serif;
+    color: #7b86ff;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+
+.input-box {
+    position: relative;
+    width: 100%;
+    margin-bottom: 18px;
+}
+
+.login-box .form-control {
+    font-family:'Saira', sans-serif;
+    padding:18px;
+    border:2px solid #c5ccff;
+    border-radius: 15px;
+}
+
+.user-icon, .pass-icon {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #7b86ff;
+    font-size: 20px;
+    pointer-events: none;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+.fb-icon, .tt-icon, .yt-icon {
+    color: #7b86ff;
+    font-size: 22px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.fb-icon:hover, .tt-icon:hover, .yt-icon:hover {
+    color: #8f9cff;
+    transform: scale(1.15);
+}
+
+.signup-submit {
+    width: 400px;
+    padding: 10px;
+    background-color: #aab6ff;
+    color: white;
+    border: 2px solid #929fff;
+    border-radius: 15px;
+    font-family: 'Saira', sans-serif;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.signup-submit:hover {
+    background-color: #8f9cff;
+    color: white;
+}
+
+.error{
+
+    font-family:'Saira', sans-serif;
+    color: #7b86ff;
+    margin: 0px;
+}
+
+.login-box p {
+    margin-bottom: 0;
+    padding-top: 4px;
+    font-family: 'Saira', sans-serif;
+    font-size: 15px;
+    color: #8a93d6;
+}
+
+.login-box p a {
+    display: inline-block;
+    margin-left: 4px;
+    font-family: 'Saira', sans-serif;
+    font-weight: 600;
+    color: #6a7cff;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.login-box p a:hover {
+    color: #5563e8;
+    border-bottom-color: #8f9cff;
+}

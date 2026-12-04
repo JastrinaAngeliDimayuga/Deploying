@@ -1,0 +1,342 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Baloo 2', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    position: relative;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+body::before {
+    content: "";
+    position: fixed; 
+    inset: -20px; 
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), 
+        url('../img/skygif.gif') center / cover no-repeat; 
+    filter: blur(5px); 
+    z-index: -1; 
+} 
+ 
+.navbar { 
+    width: 100%; 
+    height: 120px; 
+    display: flex; 
+    align-items: center; 
+    padding: 15px 40px; 
+    background: rgba(255, 255, 255, 0.55); 
+    backdrop-filter: blur(18px); 
+    box-shadow: 0 4px 25px 0 rgba(120, 150, 255, 0.15); 
+
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    z-index: 1000; 
+} 
+ 
+.logo { 
+    position: absolute; 
+    left: 40px; 
+    top: 50%; 
+    transform: translateY(-50%); 
+    height: 150px; 
+    width: auto; 
+} 
+ 
+.nav-buttons { 
+    margin-left: auto; 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+} 
+ 
+.check-arts { 
+    margin-left: 200px; 
+} 
+ 
+.nav-buttons button { 
+    font-size: 20px; 
+    font-family: 'Saira', sans-serif; 
+    padding: 14px 26px; 
+    color: #222e88; 
+    transition: 0.3s; 
+} 
+ 
+.nav-buttons button:hover { 
+    text-shadow: 0 0 40px #263186; 
+} 
+ 
+.hero-section { 
+ 
+    width: 100%; 
+    min-height: calc(100vh - 120px); 
+    display: flex; 
+    align-items: center; 
+    padding: 50px 0; 
+
+    margin-top: 120px;
+} 
+ 
+.hero-content { 
+    width: 100%; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+} 
+ 
+.hero-text { 
+ 
+    width: 50%; 
+    padding: 30px 40px; 
+} 
+ 
+ 
+.hero-text h1 { 
+    font-family: 'Archivo Black', sans-serif; 
+    font-size: 50px; 
+    color: white; 
+    line-height: 1.1; 
+    margin: 0 0 25px 0; 
+    text-align: left; 
+} 
+ 
+ 
+.hero-text p { 
+ 
+    font-family: 'Saira', sans-serif; 
+    font-size: 21px; 
+    color: #ffffff; 
+    max-width: 550px; 
+    line-height: 1.6; 
+    margin-bottom: 30px; 
+} 
+ 
+.explore-btn { 
+ 
+    display: inline-block; 
+    font-family: 'Saira', sans-serif; 
+    font-size: 20px; 
+    padding: 12px 30px; 
+    border-radius: 12px; 
+    background-color: #aab6ff; 
+    color: white; 
+    border: 2px solid #929fff; 
+    text-decoration: none; 
+    transition: 0.3s; 
+} 
+ 
+ 
+.explore-btn:hover { 
+ 
+    background-color: #8f9cff; 
+    color: white; 
+    box-shadow: 0 0 20px rgba(143, 156, 255, 0.5); 
+} 
+ 
+.hero-image { 
+ 
+    width: 50%; 
+    right: 100px; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    padding: 20px; 
+} 
+ 
+ 
+.hero-image img { 
+ 
+    display: block; 
+    width: 100%; 
+    max-width: 600px; 
+    margin-left: 300px; 
+    height: auto; 
+    object-fit: contain; 
+    filter: drop-shadow( 
+        0 15px 25px rgba(100, 110, 200, 0.25) 
+    ); 
+} 
+ 
+html { 
+    scroll-behavior: smooth; 
+} 
+ 
+.arts-section { 
+    min-height: 100vh; 
+    padding: 150px 50px 80px; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    gap: 30px; 
+    filter: drop-shadow(
+        0 20px 30px rgba(70, 80, 170, 0.30)
+    );
+    animation: floating 4s ease-in-out infinite;
+} 
+ 
+.arts-section h2 { 
+    font-family: 'Saira', sans-serif;
+    font-size: 45px; 
+    color: white; 
+}
+
+.arts-section h1 { 
+    font-family: 'Saira', sans-serif;
+    font-size: 45px; 
+    color:#8f9cff;
+}
+
+.card-text{
+
+    font-family: 'Saira', sans-serif;
+    font-size: 20px; 
+    color: #414141;
+
+}
+
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* Mobile View */
+
+@media screen and (max-width: 768px) {
+
+
+    body {
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+
+    body::before {
+        inset: -10px;
+        background-position: center;
+        background-size: cover;
+    }
+
+  
+    .navbar {
+        height: 80px;
+        padding: 10px 16px;
+        justify-content: space-between;
+    }
+
+    .logo {
+        position: static;
+        transform: none;
+        height: 85px;
+        width: auto;
+        max-width: 45%;
+        object-fit: contain;
+    }
+
+    .nav-buttons {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 8px;
+    }
+
+    .check-arts {
+        margin-left: 0;
+    }
+
+    .nav-buttons button {
+        font-size: 13px;
+        padding: 8px 10px;
+        white-space: nowrap;
+    }
+
+    .hero-section {
+        width: 100%;
+        min-height: auto;
+        margin-top: 80px;
+        padding: 35px 0 45px;
+    }
+
+    .hero-content {
+        width: 100%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .hero-text {
+        width: 100%;
+        padding: 20px 24px 0;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(30px, 8vw, 42px);
+        line-height: 1.15;
+        margin-bottom: 18px;
+        text-align: center;
+        overflow-wrap: break-word;
+    }
+
+    .hero-text p {
+        max-width: 100%;
+        font-size: 17px;
+        line-height: 1.6;
+        margin: 0 auto 24px;
+        text-align: center;
+    }
+
+    .explore-btn {
+        font-size: 17px;
+        padding: 11px 24px;
+        border-radius: 12px;
+    }
+
+    .hero-image {
+        width: 100%;
+        right: auto;
+        padding: 10px 20px;
+        justify-content: center;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        margin-left: 0;
+        object-fit: contain;
+    }
+
+    .arts-section {
+        min-height: auto;
+        padding: 65px 20px 50px;
+        gap: 22px;
+        animation: floating 4s ease-in-out infinite;
+    }
+
+    .arts-section h2,
+    .arts-section h1 {
+        font-size: clamp(28px, 7vw, 38px);
+        text-align: center;
+        line-height: 1.2;
+    }
+
+    .card-text {
+        font-size: 16px;
+        line-height: 1.6;
+        overflow-wrap: break-word;
+    }
+}
+

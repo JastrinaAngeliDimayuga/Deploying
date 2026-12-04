@@ -1,0 +1,239 @@
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 120px;
+    padding: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.75),
+        rgba(255, 255, 255, 0.45)
+    );
+
+    backdrop-filter: blur(18px);
+    box-shadow: 0 4px 25px 0 rgba(120, 150, 255, 0.15);
+    z-index: 200;
+}
+
+.navbar .container-fluid {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .logo {
+    height: 80px;
+    width: auto;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-icon-btn {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border: 2px solid #c5ccff;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.5);
+    font-size: 18px;
+    color: #6a7cff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-icon-btn:hover {
+    background: linear-gradient(135deg, #aab6ff, #8f9cff);
+    border-color: #929fff;
+    color: #fff;
+
+    box-shadow: 0 6px 18px rgba(120, 150, 255, 0.35);
+}
+
+.nav-dot {
+    position: absolute;
+    top: 8px;
+    right: 9px;
+    width: 9px;
+    height: 9px;
+    background: #ff4f9a;
+    border: 2px solid #fff;
+    border-radius: 50%;
+}
+
+.sidebar {
+    position: fixed;
+    top: 120px;
+    left: 0;
+    width: 260px;
+    height: calc(100vh - 120px);
+    display: flex;
+    flex-direction: column;
+    padding: 20px 18px;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(18px);
+    box-shadow: 4px 0 25px 0 rgba(120, 150, 255, 0.15);
+    font-family: 'Baloo 2', sans-serif;
+    z-index: 100;
+    box-sizing: border-box;
+}
+
+.side-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+.side-link {
+    display: block;
+    padding: 12px 18px;
+    border-radius: 15px;
+    font-family: 'Saira', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #6a7cff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.side-link:hover {
+    background: rgba(200, 210, 255, 0.6);
+
+    box-shadow: 0 0 10px rgba(140, 160, 255, 0.5);
+}
+
+.side-link.active {
+    background: linear-gradient(135deg, #aab6ff, #8f9cff);
+    color: #fff;
+    border: 2px solid #929fff;
+    box-shadow: 0 6px 18px rgba(120, 150, 255, 0.35);
+}
+
+.side-status {
+    margin-top: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 12px;
+    background: rgba(255, 255, 255, 0.5);
+    border: 2px solid #c5ccff;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(120, 150, 255, 0.12);
+    font-family: 'Saira', sans-serif;
+    color: #7b86ff;
+}
+
+.side-status strong {
+    display: block;
+    font-size: 12px;
+    line-height: 1.2;
+}
+
+.side-status small {
+    font-size: 10px;
+    line-height: 1.2;
+    color: #9aa3d9;
+}
+
+.switch {
+    position: relative;
+    width: 34px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background: #c5ccff;
+    border-radius: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    left: 3px;
+    top: 3px;
+    background: #fff;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+    background: #7b86ff;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(16px);
+}
+
+/* =====================================================
+   LOGOUT BUTTON
+===================================================== */
+
+.side-logout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    margin-top: 12px;
+    padding: 12px 18px;
+
+    border-radius: 15px;
+    border: 2px solid #c5ccff;
+
+    background: rgba(255, 255, 255, 0.5);
+
+    font-family: 'Saira', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+
+    color: #6a7cff;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.side-logout:hover {
+    background: linear-gradient(135deg, #aab6ff, #8f9cff);
+
+    border-color: #929fff;
+    color: #fff;
+
+    box-shadow: 0 6px 18px rgba(120, 150, 255, 0.35);
+}
+
+/* =====================================================
+   DASHBOARD CONTENT
+===================================================== */
+
+.dashboard-content {
+    margin-left: 260px;
+    margin-top: 120px;
+    padding: 24px;
+}
